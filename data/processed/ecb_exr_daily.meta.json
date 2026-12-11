@@ -33,14 +33,15 @@
     "20261204T234211Z_exr_window.csv",
     "20261208T053511Z_exr_window.csv",
     "20261210T064040Z_exr_window.csv",
-    "20261211T082359Z_exr_window.csv"
+    "20261211T082359Z_exr_window.csv",
+    "20261211T153114Z_exr_window.csv"
   ],
-  "latest_retrieved_at": "2026-12-11T08:23:59Z",
-  "days": 7217,
+  "latest_retrieved_at": "2026-12-11T15:31:14Z",
+  "days": 7218,
   "first_date": "1999-01-04",
-  "last_date": "2026-12-10",
+  "last_date": "2026-12-11",
   "obs_status_counts": {
-    "A": 14310,
+    "A": 14312,
     "H": 124
   },
   "dates_without_value": [
