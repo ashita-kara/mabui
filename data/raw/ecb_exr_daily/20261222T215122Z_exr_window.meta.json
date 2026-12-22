@@ -1,0 +1,13 @@
+{
+  "source_id": "ecb_exr_daily",
+  "file": "20261222T215122Z_exr_window.csv",
+  "retrieved_at": "2026-12-22T21:51:22Z",
+  "sha256": "f811398db5ce92f949e3d8e4749dce642bc03e7c7a63f6af32e7a5dfcd1cba7f",
+  "bytes": 13826,
+  "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.JPY+USD.EUR.SP00.A?format=csvdata&startPeriod=2026-11-07",
+  "http_last_modified": "Tue, 22 Dec 2026 14:57:08 GMT",
+  "http_content_type": "text/csv",
+  "encoding": "utf-8",
+  "mode": "window",
+  "start_period": "2026-11-07"
+}
