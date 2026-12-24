@@ -1,0 +1,12 @@
+{
+  "source_id": "mof_itn_weekly",
+  "file": "20261224T063129Z_week.csv",
+  "retrieved_at": "2026-12-24T06:31:29Z",
+  "sha256": "eedb2caee24137172621ac41ae3321ba74ff868c0fbad7ea0cf7c535fa232d13",
+  "bytes": 258957,
+  "url": "https://www.mof.go.jp/policy/international_policy/reference/itn_transactions_in_securities/week.csv",
+  "http_last_modified": "Wed, 23 Dec 2026 22:50:22 GMT",
+  "http_content_type": "text/csv",
+  "encoding": "cp932",
+  "publisher_final_update": "令和8年12月24日"
+}
